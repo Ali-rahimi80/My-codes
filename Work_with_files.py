@@ -66,4 +66,5 @@ print(f"✅ پردازش کامل شد. تعداد کل پیام‌ها: {total_
 for level in log_level_counts:
     percentage = calculate_percentage(log_level_counts[level])
     print(f"{level}: {log_level_counts[level]} پیام ({percentage}%)")
+
 print(f"📄 گزارش در فایل '{output_report_file}' ذخیره شد.")
